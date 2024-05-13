@@ -15,7 +15,6 @@ I'm a React Developer, recently i'm focus on Next-Js eco-system.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="30" height="30"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" height="30"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30" height="30"/>
-
 <!--
 
 **drimov/drimov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
