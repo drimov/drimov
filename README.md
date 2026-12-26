@@ -11,7 +11,7 @@ Based in Reunion Island. I've been building websites and custom tools since 2014
 - 💻 Currently freelancing
 - 📚 Always learning, right now about AI
 - 🎯 Open to new opportunities
-- 💬 Get in touch: my email is on my profile
+- 💬 Get in touch: [dimitrilho@gmail.com](mailto:dimitrilho@gmail.com)
 
 > ***Before being a profession, it's a passion.***
 
