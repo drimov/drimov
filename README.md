@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-Based in Reunion Island. I've been building websites and custom tools since 2014.
+Based in Reunion Island. I build websites and custom tools, and I've been freelancing since 2023.
 
 - 💻 Currently freelancing
 - 📚 Always learning, right now about AI
